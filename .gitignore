@@ -17,6 +17,8 @@ env/
 tools/_tmp_cfg.txt
 tools/*.local.json
 tools/config.json
+# 本地辅助脚本（图标生成、配置串生成等）不入库
+tools/
 config.json
 
 
