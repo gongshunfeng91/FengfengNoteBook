@@ -1,0 +1,13 @@
+{
+  "scopes": {
+    "tenant": [
+      "bitable:app",
+      "contact:user.phone:readonly",
+      "im:message:send_as_bot",
+      "wiki:node:read"
+    ],
+    "user": [
+      "contact:user.base:readonly"
+    ]
+  }
+}

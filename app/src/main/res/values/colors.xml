@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色：与 logo 一致的绿色 -->
+    <color name="brand_start">#66D69C</color>
+    <color name="brand_mid">#46B47B</color>
+    <color name="brand_end">#2A975F</color>
+
+    <!-- 自适应图标背景：与 logo 底色一致的浅绿 -->
+    <color name="ic_launcher_background">#EDF3EF</color>
+
+    <!-- 状态栏：与首页顶部「你好」区域一致 -->
+    <color name="status_bar">#3EB575</color>
+
+    <color name="status_synced">#2EA121</color>
+    <color name="status_syncing">#3370FF</color>
+    <color name="status_pending">#8F959E</color>
+    <color name="status_failed">#F54A45</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="fengfengnote.db" />
+        <exclude domain="database" path="fengfengnote.db-shm" />
+        <exclude domain="database" path="fengfengnote.db-wal" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="fengfengnote.db" />
+        <exclude domain="database" path="fengfengnote.db-shm" />
+        <exclude domain="database" path="fengfengnote.db-wal" />
+    </device-transfer>
+</data-extraction-rules>

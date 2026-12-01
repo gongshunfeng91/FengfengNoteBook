@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- 与新 logo 底色一致，前景整图铺满时边缘不会露出色差 -->
+    <solid android:color="@color/ic_launcher_background" />
+</shape>

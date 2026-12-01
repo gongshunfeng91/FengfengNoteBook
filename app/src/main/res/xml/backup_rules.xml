@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  数据库与配置不参与自动备份：多设备间状态会互相覆盖。
+-->
+<full-backup-content>
+    <exclude domain="database" path="fengfengnote.db" />
+    <exclude domain="database" path="fengfengnote.db-shm" />
+    <exclude domain="database" path="fengfengnote.db-wal" />
+    <exclude domain="sharedpref" path="fengfengnote_config.preferences_pb" />
+</full-backup-content>

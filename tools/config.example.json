@@ -1,0 +1,13 @@
+{
+  "app_id": "cli_xxxxxxxxxxxxxxxx",
+  "app_secret": "你的APP_SECRET填在这里",
+  "app_token": "bascnxxxxxxxxxxxxxx",
+  "ledger_table_id": "tblLedgerReplace",
+  "exercise_table_id": "tblExerciseReplace",
+  "social_gift_table_id": "tblSocialGiftReplace",
+  "birthday_table_id": "tblBirthdayReplace",
+  "fish_table_id": "tblFishingReplace",
+  "ledger_category_table_id": "tblLedgerCategoryReplace",
+  "exercise_type_table_id": "tblExerciseTypeReplace",
+  "fish_species_table_id": "tblFishSpeciesReplace"
+}

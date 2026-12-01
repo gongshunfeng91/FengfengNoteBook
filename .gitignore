@@ -1,0 +1,56 @@
+.kotlin/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+dist/
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本地生成的配置文件（含 secret，绝不入库）
+tools/_tmp_cfg.txt
+tools/*.local.json
+tools/config.json
+config.json
+
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android / Gradle 构建产物
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+.gradle/
+build/
+app/build/
+captures/
+
+# 正式包签名密码（keystore 本身已被 *.jks 排除）
+keystore/keystore.properties
+
+_tok.txt
+_t*.txt
+_*.png
+
+# 日志
+*.log
+
+docs/微信记账簿/
+# AI 协作过程记录（不入库）
+.superpowers/
+docs/superpowers/

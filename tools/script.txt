@@ -1,0 +1,2 @@
+adb push .\app\build\outputs\apk\debug\锋锋记事簿-debug.apk /sdcard/Download/锋锋记事簿-debug.apk
+adb install -r "app\build\outputs\apk\debug\锋锋记事簿-debug.apk"
