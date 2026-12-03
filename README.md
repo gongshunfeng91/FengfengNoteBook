@@ -4,9 +4,9 @@
 
 数据只存在自己手机里，可以打包备份到自己邮箱，也可以同步到你自己的飞书多维表格——没有账号、没有云端服务器、没有广告。
 
-下载：https://github.com/gongshunfeng91/FengfengNoteBook/releases/tag/V1.0.0
-项目地址：https://github.com/gongshunfeng91/FengfengNoteBook
-国内建议访问（github网不太好代码没有更新了，gitee已经更新了很多版了）：https://gitee.com/gongshunfeng91_0/fengfeng-note-book
+ - 下载：https://github.com/gongshunfeng91/FengfengNoteBook/releases/tag/V1.0.0
+ - 项目地址：https://github.com/gongshunfeng91/FengfengNoteBook
+ - 国内建议访问（github网不太好代码没有更新了，gitee已经更新了很多版了）：https://gitee.com/gongshunfeng91_0/fengfeng-note-book
 
 ![记账明细](docs/APP截图和视频/2-记账明细.png)
 
