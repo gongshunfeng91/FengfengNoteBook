@@ -6,6 +6,7 @@
 
 下载：https://github.com/gongshunfeng91/FengfengNoteBook/releases/tag/V1.0.0
 项目地址：https://github.com/gongshunfeng91/FengfengNoteBook
+国内建议访问（github网不太好代码没有更新了，gitee已经更新了很多版了）：https://gitee.com/gongshunfeng91_0/fengfeng-note-book
 
 ![记账明细](docs/APP截图和视频/2-记账明细.png)
 
